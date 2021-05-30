@@ -14,7 +14,7 @@ Welcome to the aulajavascript wiki!
 <h1> Java Script</h1>
 </body>
 /*
-// nome="reginaFlorencio"
+// nome="ReginaFlorencio"
 //var qualificação= "Pedagoga";
 
 */
