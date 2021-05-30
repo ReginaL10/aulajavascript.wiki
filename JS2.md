@@ -14,9 +14,9 @@ Welcome to the aulajavascript wiki!
 <h1> Java Script</h1>
 <body>
 /*
-var nome="Regina Florencio";
-var qualificação= Pedagoga;
-var frase="Aprender a aprender; 
+// nome="reginaFlorencio"
+//var qualificação= "Pedagoga";
+//var frase="Aprender a aprender; 
 //alert (nome)
 //alert ("qualificação");
 console.log(nome)
