@@ -12,21 +12,18 @@ Welcome to the aulajavascript wiki!
   alert(meu primeiroJS");
  </script>
 <h1> Java Script</h1>
+<body>
 /*
 var nome="Regina Florencio";
 var qualificação= Pedagoga;
-var frase="Aprender a aprendendo"; 
+var frase="Aprender a aprender; 
 //alert (nome)
 //alert ("qualificação");
 console.log(nome)
 console.log (qualificação)
-console.log (frase.replace("aprendendo","Aprender"));
-alert(frase.replace("aprendendo","aprender"));
-console.log(frase.toolowercase());
 
-
-
-console.log(qualificação)
+</body>
+</html>
 
 
 
