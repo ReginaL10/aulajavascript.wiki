@@ -1,4 +1,4 @@
-Welcome to the aulajavascript wiki!
+#### Welcome to the aulajavascript wiki!
 
 <>index.html
 <!DOCTYPE html>
@@ -24,7 +24,25 @@ Welcome to the aulajavascript wiki!
 //alert ("qualificação");
 console.log(nome)
 console.log (qualificação)
+`function Soma )n1,n2){
+returnn1+n2
+}= true
+}else{
+validar=false
+}
+  return=validar;
+}var idade=prompt("qual sua idade");
+validade idade(idade)
+console.log(validar)
 
+
+
+function valida idade (idade){
+var validar=0;
+if(idade>=18){
+validar
+
+`
 </body>
 </html>
 
